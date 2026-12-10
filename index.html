@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WinBase — Windows History Archive</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#eef3f9;color:#17243a}
+header{background:#102b55;color:white;padding:28px 8%;border-bottom:4px solid #3997ff}
+header h1{font-size:38px;margin:0}
+header p{color:#c8ddf7;margin:8px 0 0}
+nav{background:#183c70;padding:14px 8%;display:flex;gap:25px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+nav a:hover{color:#80c4ff}
+.hero{padding:65px 8%;background:linear-gradient(120deg,#16427d,#287dcc);color:white}
+.hero h2{font-size:36px;margin:0 0 12px}
+.hero p{font-size:18px;max-width:650px;line-height:1.6}
+.button{display:inline-block;background:white;color:#17457e;padding:12px 20px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:12px}
+main{max-width:1100px;margin:auto;padding:35px 20px}
+h2.section-title{color:#17457e}
+.search{width:100%;padding:14px;border:1px solid #b8c9dc;border-radius:8px;font-size:16px;margin:10px 0 25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border:1px solid #d6e1ef;border-radius:12px;padding:20px;box-shadow:0 3px 12px #16345a12}
+.card h3{margin:0 0 8px;color:#17457e;font-size:22px}
+.year{color:#397fbd;font-weight:bold}
+.card p{line-height:1.5;color:#53647a}
+.tag{display:inline-block;background:#e5f1ff;color:#18549a;padding:5px 9px;border-radius:5px;font-size:12px}
+.about{background:white;padding:25px;border-radius:12px;margin-top:35px;line-height:1.7}
+footer{text-align:center;background:#102b55;color:#d5e5f7;padding:25px;margin-top:35px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🪟 WinBase</h1>
+<p>Windows History, Downloads &amp; Software Archive</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#versions">Windows versions</a>
+<a href="#about">About</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Explore the history of Windows</h2>
+<p>Discover Microsoft Windows from its beginnings in 1985 to the latest Windows 11. Explore old interfaces, release dates, system requirements and interesting facts.</p>
+<a class="button" href="#versions">Explore Windows versions →</a>
+</section>
+
+<main>
+<section id="versions">
+<h2 class="section-title">Windows versions</h2>
+<p>Browse the Windows timeline, from the earliest releases to modern systems.</p>
+
+<input class="search" id="search" type="search" placeholder="Search Windows versions...">
+
+<div class="grid" id="catalog">
+
+<div class="card">
+<span class="tag">Classic</span>
+<h3>Windows 1.0</h3>
+<div class="year">1985</div>
+<p>The first retail version of Microsoft Windows, introducing a graphical environment.</p>
+</div>
+
+<div class="card">
+<span class="tag">Classic</span>
+<h3>Windows 2.0</h3>
+<div class="year">1987</div>
+<p>An early Windows release with improved window management and graphics.</p>
+</div>
+
+<div class="card">
+<span class="tag">Classic</span>
+<h3>Windows 3.0</h3>
+<div class="year">1990</div>
+<p>A major step forward for the Windows graphical interface.</p>
+</div>
+
+<div class="card">
+<span class="tag">Classic</span>
+<h3>Windows 3.1</h3>
+<div class="year">1992</div>
+<p>A popular classic version with TrueType fonts and improved multimedia support.</p>
+</div>
+
+<div class="card">
+<span class="tag">Classic</span>
+<h3>Windows 95</h3>
+<div class="year">1995</div>
+<p>Introduced the Start menu and taskbar that became familiar to millions.</p>
+</div>
+
+<div class="card">
+<span class="tag">Classic</span>
+<h3>Windows 98</h3>
+<div class="year">1998</div>
+<p>An evolution of Windows 95 with improved hardware and internet support.</p>
+</div>
+
+<div class="card">
+<span class="tag">Older</span>
+<h3>Windows 2000</h3>
+<div class="year">2000</div>
+<p>A business-focused Windows version based on the NT family.</p>
+</div>
+
+<div class="card">
+<span class="tag">Older</span>
+<h3>Windows ME</h3>
+<div class="year">2000</div>
+<p>A home version of Windows with multimedia and system recovery features.</p>
+</div>
+
+<div class="card">
+<span class="tag">Older</span>
+<h3>Windows XP</h3>
+<div class="year">2001</div>
+<p>A famous Windows release known for its colorful Luna interface.</p>
+</div>
+
+<div class="card">
+<span class="tag">Older</span>
+<h3>Windows Vista</h3>
+<div class="year">2007</div>
+<p>Introduced the Aero glass visual design and many interface changes.</p>
+</div>
+
+<div class="card">
+<span class="tag">Modern</span>
+<h3>Windows 7</h3>
+<div class="year">2009</div>
+<p>A widely loved release focused on usability and performance improvements.</p>
+</div>
+
+<div class="card">
+<span class="tag">Modern</span>
+<h3>Windows 8</h3>
+<div class="year">2012</div>
+<p>Introduced a new Start screen and a touch-focused interface.</p>
+</div>
+
+<div class="card">
+<span class="tag">Modern</span>
+<h3>Windows 8.1</h3>
+<div class="year">2013</div>
+<p>An update that refined the Windows 8 experience.</p>
+</div>
+
+<div class="card">
+<span class="tag">Modern</span>
+<h3>Windows 10</h3>
+<div class="year">2015</div>
+<p>Returned the Start menu and introduced the Windows-as-a-service model.</p>
+</div>
+
+<div class="card">
+<span class="tag">Modern</span>
+<h3>Windows 11</h3>
+<div class="year">2021</div>
+<p>A modern Windows version with a redesigned Start menu and desktop.</p>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<h2 class="section-title">About WinBase</h2>
+<p>WinBase is an independent educational archive dedicated to the history of Microsoft Windows. Our goal is to preserve information about operating systems, their interfaces, features and evolution.</p>
+<p>More version pages, screenshots, system requirements and software information will be added over time.</p>
+</section>
+</main>
+
+<footer>
+<p>© 2026 WinBase — Windows History Archive</p>
+<p>Independent fan-made educational project. Not affiliated with Microsoft.</p>
+</footer>
+
+<script>
+const search = document.getElementById("search");
+const cards = document.querySelectorAll(".card");
+
+search.addEventListener("input", function() {
+  const query = this.value.toLowerCase();
+  cards.forEach(card => {
+    card.style.display = card.textContent.toLowerCase().includes(query)
+      ? ""
+      : "none";
+  });
+});
+</script>
+
+</body>
+</html>
